@@ -1,0 +1,77 @@
+
+:root{--accent:#ff4b4b;--bg1:#0f1724;--bg2:#111827;--muted:#cbd5e1}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family: 'Inter', 'Segoe UI', Roboto, Arial, sans-serif;background:linear-gradient(135deg,var(--bg1) 0%, #1f2937 40%, #111827 100%);color:#f8fafc}
+.container{max-width:1150px;margin:0 auto;padding:28px}
+
+/* Topbar */
+.topbar{background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(255,255,255,0.02));backdrop-filter:blur(6px);}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 28px}
+.brand{font-weight:700;color:var(--accent);font-size:1.05rem}
+.main-nav a{margin-left:20px;text-decoration:none;color:rgba(255,255,255,0.9);font-weight:600}
+.btn-contact{background:transparent;border:2px solid rgba(255,255,255,0.06);color:#fff;padding:8px 12px;border-radius:8px}
+
+/* Hero */
+.hero{padding:90px 0;text-align:center}
+.hero-inner{display:flex;align-items:center;justify-content:center}
+.small{letter-spacing:2px;color:rgba(255,255,255,0.8);font-weight:600}
+.huge{font-size:48px;letter-spacing:2px;margin:16px 0;color:#fff;max-width:1000px}
+
+/* About */
+.about-section{background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));color:#f8fafc;padding:40px 0;margin:40px 0;border-radius:8px}
+.about-inner{display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:center}
+.profile{width:220px;height:220px;border-radius:50%;object-fit:cover;background:#fff;padding:6px}
+.about-copy h2{font-size:30px;margin:0 0 10px;color:#fff}
+.about-copy p{line-height:1.6;color:#e6eef6}
+.btn.resume{display:inline-block;margin-top:12px;padding:10px 16px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none}
+
+/* Projects */
+.section{padding:60px 0}
+.center{text-align:center}
+.muted{color:rgba(255,255,255,0.7)}
+.rule{width:60%;height:1px;background:linear-gradient(90deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));margin:18px auto 32px}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;padding-top:24px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));color:#fff;border-radius:12px;padding:28px;text-align:center;box-shadow:0 20px 40px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+.card-icon{width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,0.03);color:var(--accent);margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-weight:700}
+.card h3{margin:12px 0}
+.card-desc{color:#dfe7ee}
+
+/* Skills */
+.skills-inner{background:transparent;padding-top:10px}
+.skills-grid{display:flex;gap:48px;justify-content:space-between;padding:26px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));color:#fff;border-radius:8px}
+.skills-col{flex:1}
+.skill-row{display:flex;align-items:center;margin:12px 0;gap:18px}
+.skill-row span{width:140px;color:#cbd5e1}
+.bar{flex:1;height:12px;background:rgba(255,255,255,0.12);border-radius:999px;overflow:hidden}
+.bar-fill{height:100%;background:linear-gradient(90deg,var(--accent),#ff8b8b);border-radius:999px}
+.w-90{width:90%}
+.w-85{width:85%}
+.w-80{width:80%}
+.w-75{width:75%}
+.w-70{width:70%}
+.w-65{width:65%}
+.w-60{width:60%}
+
+/* Contact*/
+.contact.dark{background:linear-gradient(180deg,#0b1220 0%, #09111a 100%);padding:60px 0;border-radius:8px}
+.contact-inner{max-width:780px;margin:0 auto;background:linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:8px}
+.contact-inner h2{color:#fff;text-align:center}
+.contact-form{display:flex;flex-direction:column;gap:16px;margin-top:12px}
+.contact-form input, .contact-form textarea{padding:14px 16px;border:none;border-radius:8px;background:linear-gradient(180deg,#ffffff 0%, #f0f0f0 100%);color:#0b1220;font-weight:600}
+.contact-form input::placeholder, .contact-form textarea::placeholder{color:#666}
+.contact-form textarea{min-height:140px;resize:vertical}
+.btn.send{width:180px;padding:12px 18px;background:linear-gradient(90deg,var(--accent),#ff8b8b);color:#fff;border:none;border-radius:10px;font-weight:700;align-self:flex-start}
+
+/* Footer */
+@media(max-width:900px){
+  .about-inner{grid-template-columns:1fr;text-align:center}
+  .projects-grid{grid-template-columns:1fr}
+  .skills-grid{flex-direction:column}
+  .contact-inner{padding:18px}
+  .btn.send{align-self:center}
+}
+
+.site-footer{padding:20px 0;background:transparent;text-align:center}
+.footer-inner p{color:#cbd5e1}
+
+.sr-only{position:absolute;left:-9999px}

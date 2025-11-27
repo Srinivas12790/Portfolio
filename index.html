@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio - Srinivas Yerigera</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="topbar" class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">Srinivas Yerigera</div>
+      <div class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Bio</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#skills">Skills</a>
+        <a class="btn-contact" href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="small">I BELIEVE IN</p>
+        <h1 class="huge">EAT (); SLEEP (); CODE (); REPEAT ();</h1>
+      </div>
+    </div>
+  </div>
+
+  <div id="about" class="about-section">
+    <div class="container about-inner">
+      <div class="about-media">
+        <img src="assets/srinivas_formal.jpg" alt="Srinivas" class="profile">
+      </div>
+      <div class="about-copy">
+        <h2>Srinivas Yerigera</h2>
+        <p>I am a passionate final year student pursuing  Integrated Mtech in Software Engineering. My first experience with code began when I started to learn python in my first year  coding knowledge. Since then I have worked on web apps, computer vision projects, and machine learning systems.</p>
+        <p>I have built Django apps, real-time posture detection using MediaPipe/OpenCV, and computer-vision people counters. I enjoy building production-ready features and clean code.</p>
+        <a class="btn resume" href="assets/Srinivas_Yerigera_August.pdf" download>Download My Resume</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="projects" class="section projects">
+    <div class="container">
+      <h2 class="center">PORTFOLIO</h2>
+      <p class="center muted">Selected technical projects</p>
+      <div class="rule"></div>
+
+      <div class="projects-grid">
+        <div class="card">
+          <div class="card-icon">DB</div>
+          <h3>Budget Buddy</h3>
+          <p class="card-desc">Django personal finance web app: budgets, transactions, goals, user profiles and content recommendations. Tech: Django, PostgreSQL, JavaScript.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">MP</div>
+          <h3>Vyayam — Posture Correction</h3>
+          <p class="card-desc">Real-time pose detection & feedback using MediaPipe, OpenCV, and a lightweight deep-learning classifier for yoga poses.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">PC</div>
+          <h3>Trinetra — People Counter</h3>
+          <p class="card-desc">Computer-vision people counting system optimized for constrained hardware using OpenCV methods.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="skills" class="section skills">
+    <div class="container">
+      <div class="skills-inner">
+        <h2 class="center">SKILLS</h2>
+        <div class="skills-grid">
+          <div class="skills-col">
+            <h4>Programming & Tools</h4>
+            <div class="skill-row"><span>Python</span><div class="bar"><div class="bar-fill w-90"></div></div></div>
+            <div class="skill-row"><span>Java</span><div class="bar"><div class="bar-fill w-75"></div></div></div>
+            <div class="skill-row"><span>HTML / CSS</span><div class="bar"><div class="bar-fill w-85"></div></div></div>
+            <div class="skill-row"><span>Django</span><div class="bar"><div class="bar-fill w-80"></div></div></div>
+            <div class="skill-row"><span>JavaScript</span><div class="bar"><div class="bar-fill w-70"></div></div></div>
+            <div class="skill-row"><span>Git / Docker</span><div class="bar"><div class="bar-fill w-75"></div></div></div>
+          </div>
+
+          <div class="skills-col">
+            <h4>Languages Proficiency</h4>
+            <div class="skill-row"><span>English</span><div class="bar"><div class="bar-fill w-95"></div></div></div>
+            <div class="skill-row"><span>Hindi</span><div class="bar"><div class="bar-fill w-90"></div></div></div>
+            <div class="skill-row"><span>Telugu</span><div class="bar"><div class="bar-fill w-100"></div></div></div>
+            <div class="skill-row"><span>Kannada</span><div class="bar"><div class="bar-fill w-90"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="contact" class="section contact dark">
+    <div class="container contact-inner">
+      <h2 class="center">CONTACT</h2>
+      <form class="contact-form" action="#" method="post">
+        <label class="sr-only" for="name">Name</label>
+        <input id="name" name="name" placeholder="ENTER YOUR NAME" />
+
+        <label class="sr-only" for="email">Email</label>
+        <input id="email" name="email" placeholder="ENTER YOUR EMAIL" />
+
+        <label class="sr-only" for="message">Message</label>
+        <textarea id="message" name="message" placeholder="ENTER YOUR MESSAGE"></textarea>
+
+        <button class="btn send">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2025</span> Srinivas Yerigera. All rights reserved.</p>
+    </div>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
